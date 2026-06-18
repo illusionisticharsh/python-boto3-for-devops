@@ -8,7 +8,8 @@ response1 = s3.list_buckets()
 
 print (response1)
 
-for
+for item in response1['Buckets']:
+    print (item['Name'])
 
 
 
